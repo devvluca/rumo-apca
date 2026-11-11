@@ -1,0 +1,461 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1E2ED3CD216483251FA20937 /* GeometriaRotas.swift in Sources */ = {isa = PBXBuildFile; fileRef = A365B090F81655E9825A988C /* GeometriaRotas.swift */; };
+		291CECD586BBBBFBAC0F6BBB /* CartaoBusca.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDF35BFA3B6F681120025D7E /* CartaoBusca.swift */; };
+		40D0413BFB4EEACCD14CDD8F /* Tema.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FD281F9A662D4F4F6EBF7DD /* Tema.swift */; };
+		49A0AF654CD25713EDF5060C /* DetalheRotaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B287919B783CF7F39FC21310 /* DetalheRotaView.swift */; };
+		5397B3BAD053ACDF4B6B0670 /* ListaRotasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D33378896B9E1491D31934E /* ListaRotasView.swift */; };
+		57862D7D0237B6BF8533F326 /* BuscaLocalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 217D93592405DE5C6A4C9B7B /* BuscaLocalView.swift */; };
+		611EE2349F9E1E65F5C09CE4 /* CenarioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D80A9880EFEFAD9E1C482A8 /* CenarioView.swift */; };
+		6902FDB57501F581B6EB1748 /* ProjetoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F7054F0392C53A4075649B0 /* ProjetoView.swift */; };
+		72B3776C7499A275B269D341 /* Planejador.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ECF25849761EC8FC741B8BA /* Planejador.swift */; };
+		7869541991DD7DB551774C49 /* LaboratorioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E919199E679196911609231E /* LaboratorioView.swift */; };
+		78DD02628FC536DA78C635E8 /* PrioridadeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE564D06EAFA885F28BF0881 /* PrioridadeView.swift */; };
+		85F962D044D994BF7243CC68 /* MapaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 854EDD73555A3BD03DFEE4C5 /* MapaView.swift */; };
+		8A630BF9CA88766C7AA5CABC /* RumoCore in Frameworks */ = {isa = PBXBuildFile; productRef = D4843A9B52D38823B1320C4C /* RumoCore */; };
+		9A97BE829900E3041D0B269E /* AnaliseLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFEA85C5739F8FE593E7D1E7 /* AnaliseLab.swift */; };
+		C134D0CAAA5E9D771618808A /* PainelInferior.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF1498D04A0956BE4D98AC8 /* PainelInferior.swift */; };
+		CDBE16E6AF4747D706116709 /* RumoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBF56CD04A56EFA212C930A1 /* RumoApp.swift */; };
+		FE94996C60942CF9BD183989 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F6A7D1BEE9755DC5A986DA20 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1ECF25849761EC8FC741B8BA /* Planejador.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Planejador.swift; sourceTree = "<group>"; };
+		217D93592405DE5C6A4C9B7B /* BuscaLocalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuscaLocalView.swift; sourceTree = "<group>"; };
+		3A2624FFDF3CC806EAD96C46 /* RumoCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = RumoCore; path = RumoCore; sourceTree = SOURCE_ROOT; };
+		3D33378896B9E1491D31934E /* ListaRotasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListaRotasView.swift; sourceTree = "<group>"; };
+		4F7054F0392C53A4075649B0 /* ProjetoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjetoView.swift; sourceTree = "<group>"; };
+		568F3CAA1C674B6915F09878 /* Rumo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Rumo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6FD281F9A662D4F4F6EBF7DD /* Tema.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tema.swift; sourceTree = "<group>"; };
+		7D80A9880EFEFAD9E1C482A8 /* CenarioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CenarioView.swift; sourceTree = "<group>"; };
+		854EDD73555A3BD03DFEE4C5 /* MapaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapaView.swift; sourceTree = "<group>"; };
+		A365B090F81655E9825A988C /* GeometriaRotas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeometriaRotas.swift; sourceTree = "<group>"; };
+		B287919B783CF7F39FC21310 /* DetalheRotaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetalheRotaView.swift; sourceTree = "<group>"; };
+		BFF1498D04A0956BE4D98AC8 /* PainelInferior.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PainelInferior.swift; sourceTree = "<group>"; };
+		CDF35BFA3B6F681120025D7E /* CartaoBusca.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartaoBusca.swift; sourceTree = "<group>"; };
+		CFEA85C5739F8FE593E7D1E7 /* AnaliseLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnaliseLab.swift; sourceTree = "<group>"; };
+		DBF56CD04A56EFA212C930A1 /* RumoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RumoApp.swift; sourceTree = "<group>"; };
+		E919199E679196911609231E /* LaboratorioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaboratorioView.swift; sourceTree = "<group>"; };
+		F6A7D1BEE9755DC5A986DA20 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FE564D06EAFA885F28BF0881 /* PrioridadeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrioridadeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		61E8CB3C7A2FC31733FB829A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A630BF9CA88766C7AA5CABC /* RumoCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		348DDB928786B134F17AAE9B /* Projeto */ = {
+			isa = PBXGroup;
+			children = (
+				4F7054F0392C53A4075649B0 /* ProjetoView.swift */,
+			);
+			path = Projeto;
+			sourceTree = "<group>";
+		};
+		37F5210B11DF7E11BF5700BC /* Laboratorio */ = {
+			isa = PBXGroup;
+			children = (
+				CFEA85C5739F8FE593E7D1E7 /* AnaliseLab.swift */,
+				E919199E679196911609231E /* LaboratorioView.swift */,
+			);
+			path = Laboratorio;
+			sourceTree = "<group>";
+		};
+		3E8651B19E8E939EBA2C8A66 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				3A2624FFDF3CC806EAD96C46 /* RumoCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		59D30CFD6DA202F482935CAE /* Estado */ = {
+			isa = PBXGroup;
+			children = (
+				1ECF25849761EC8FC741B8BA /* Planejador.swift */,
+			);
+			path = Estado;
+			sourceTree = "<group>";
+		};
+		9E4095394791154068DC4915 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				568F3CAA1C674B6915F09878 /* Rumo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AD28BA2FA636A8DC3B503347 /* Rotas */ = {
+			isa = PBXGroup;
+			children = (
+				217D93592405DE5C6A4C9B7B /* BuscaLocalView.swift */,
+				CDF35BFA3B6F681120025D7E /* CartaoBusca.swift */,
+				7D80A9880EFEFAD9E1C482A8 /* CenarioView.swift */,
+				B287919B783CF7F39FC21310 /* DetalheRotaView.swift */,
+				A365B090F81655E9825A988C /* GeometriaRotas.swift */,
+				3D33378896B9E1491D31934E /* ListaRotasView.swift */,
+				854EDD73555A3BD03DFEE4C5 /* MapaView.swift */,
+				BFF1498D04A0956BE4D98AC8 /* PainelInferior.swift */,
+				FE564D06EAFA885F28BF0881 /* PrioridadeView.swift */,
+			);
+			path = Rotas;
+			sourceTree = "<group>";
+		};
+		F4F22EEF32227898D288A4A1 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F6A7D1BEE9755DC5A986DA20 /* Assets.xcassets */,
+				DBF56CD04A56EFA212C930A1 /* RumoApp.swift */,
+				F96AAD4D667B8712B22D0A86 /* Design */,
+				59D30CFD6DA202F482935CAE /* Estado */,
+				37F5210B11DF7E11BF5700BC /* Laboratorio */,
+				348DDB928786B134F17AAE9B /* Projeto */,
+				AD28BA2FA636A8DC3B503347 /* Rotas */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		F96AAD4D667B8712B22D0A86 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				6FD281F9A662D4F4F6EBF7DD /* Tema.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		FE42879077FC58197FE77E62 = {
+			isa = PBXGroup;
+			children = (
+				F4F22EEF32227898D288A4A1 /* App */,
+				3E8651B19E8E939EBA2C8A66 /* Packages */,
+				9E4095394791154068DC4915 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		60931ACA55AEC84294B29F9C /* Rumo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA8AC45BA1C37EB7F6E35623 /* Build configuration list for PBXNativeTarget "Rumo" */;
+			buildPhases = (
+				4AFF97DF7E0050F7262C523A /* Sources */,
+				4FC6E58554227B06F8851FAE /* Resources */,
+				61E8CB3C7A2FC31733FB829A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Rumo;
+			packageProductDependencies = (
+				D4843A9B52D38823B1320C4C /* RumoCore */,
+			);
+			productName = Rumo;
+			productReference = 568F3CAA1C674B6915F09878 /* Rumo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3E75BEC4FC85CCB212FD5198 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					60931ACA55AEC84294B29F9C = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F87ABD92E5FD480275284668 /* Build configuration list for PBXProject "Rumo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FE42879077FC58197FE77E62;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0E6B1FE28FAE15862B62A246 /* XCLocalSwiftPackageReference "RumoCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9E4095394791154068DC4915 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				60931ACA55AEC84294B29F9C /* Rumo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4FC6E58554227B06F8851FAE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE94996C60942CF9BD183989 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4AFF97DF7E0050F7262C523A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A97BE829900E3041D0B269E /* AnaliseLab.swift in Sources */,
+				57862D7D0237B6BF8533F326 /* BuscaLocalView.swift in Sources */,
+				291CECD586BBBBFBAC0F6BBB /* CartaoBusca.swift in Sources */,
+				611EE2349F9E1E65F5C09CE4 /* CenarioView.swift in Sources */,
+				49A0AF654CD25713EDF5060C /* DetalheRotaView.swift in Sources */,
+				1E2ED3CD216483251FA20937 /* GeometriaRotas.swift in Sources */,
+				7869541991DD7DB551774C49 /* LaboratorioView.swift in Sources */,
+				5397B3BAD053ACDF4B6B0670 /* ListaRotasView.swift in Sources */,
+				85F962D044D994BF7243CC68 /* MapaView.swift in Sources */,
+				C134D0CAAA5E9D771618808A /* PainelInferior.swift in Sources */,
+				72B3776C7499A275B269D341 /* Planejador.swift in Sources */,
+				78DD02628FC536DA78C635E8 /* PrioridadeView.swift in Sources */,
+				6902FDB57501F581B6EB1748 /* ProjetoView.swift in Sources */,
+				CDBE16E6AF4747D706116709 /* RumoApp.swift in Sources */,
+				40D0413BFB4EEACCD14CDD8F /* Tema.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		06E4EC843FA960BF58C2E1A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		32C6CE73208825A2054B3EFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Rumo;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.apca.rumo;
+				PRODUCT_NAME = Rumo;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8CFFA03276A42D64C02CAACE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		B606A0061BCE61C61CEFA75D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Rumo;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.apca.rumo;
+				PRODUCT_NAME = Rumo;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F87ABD92E5FD480275284668 /* Build configuration list for PBXProject "Rumo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8CFFA03276A42D64C02CAACE /* Debug */,
+				06E4EC843FA960BF58C2E1A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FA8AC45BA1C37EB7F6E35623 /* Build configuration list for PBXNativeTarget "Rumo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				32C6CE73208825A2054B3EFA /* Debug */,
+				B606A0061BCE61C61CEFA75D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		0E6B1FE28FAE15862B62A246 /* XCLocalSwiftPackageReference "RumoCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = RumoCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D4843A9B52D38823B1320C4C /* RumoCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RumoCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 3E75BEC4FC85CCB212FD5198 /* Project object */;
+}

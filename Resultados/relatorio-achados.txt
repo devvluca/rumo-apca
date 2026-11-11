@@ -1,0 +1,73 @@
+# Achados — Quadro 2 (Etapa 2), Igreja da Sé → Igrejinha de Piedade
+
+  Dijkstra (tempo)                           Aplicativo                             35.0 min · R$ 42.00 · 3200 g · expandiu 4 nós
+  Dijkstra (custo)                           Ônibus → Metrô → Metrô → Ônibus        82.0 min · R$ 14.00 · 525 g · expandiu 6 nós
+  Dijkstra (co₂)                             Ônibus → Metrô → Metrô → Ônibus        82.0 min · R$ 14.00 · 525 g · expandiu 6 nós
+  A* (h a 25 km/h)                           Aplicativo                             35.0 min · R$ 42.00 · 3200 g · expandiu 2 nós
+  A* (h admissível, 40 km/h)                 Aplicativo                             35.0 min · R$ 42.00 · 3200 g · expandiu 2 nós
+  Soma ponderada por aresta (Etapa 2)        Aplicativo                             35.0 min · R$ 42.00 · 3200 g · expandiu 6 nós
+    custo normalizado acumulado da rota escolhida: 0.9114
+  Pareto + soma ponderada por rota: Ônibus → Metrô → Metrô → Ônibus → pontuação 0.6328
+  Pareto + soma ponderada por rota: Aplicativo → pontuação 0.7134
+
+  Heurística a 25 km/h admissível? NÃO
+    h(Igreja da Sé (Olinda)) = 56.6 min > custo real 35.0 min
+  Velocidade máxima do grafo (h admissível): 40.4 km/h
+  Quadro 4 declara 80 min; soma real das arestas da rota multimodal: 82 min
+
+## Sensibilidade (Quadro 2): rota recomendada × α  (β:γ mantidos na razão 3:2)
+  α = 0.00 → Ônibus → Metrô → Metrô → Ônibus
+  α = 0.60 → Aplicativo
+
+# Rede RMR expandida — |V| = 113, |E| = 644
+
+## Fora de pico
+  Dijkstra (tempo)                           Aplicativo                             43.2 min · R$ 41.50 · 3056 g · expandiu 88 nós
+  Dijkstra (custo)                           A pé → Ônibus → A pé → Metrô → Ônibus  168.6 min · R$ 8.55 · 691 g · expandiu 84 nós
+  Dijkstra (co₂)                             A pé → Ônibus → BRT → A pé → Metrô → A 153.9 min · R$ 17.85 · 273 g · expandiu 58 nós
+  A* (h admissível, 30 km/h)                 Aplicativo                             43.2 min · R$ 41.50 · 3056 g · expandiu 10 nós
+  Soma ponderada por aresta (Etapa 2)        Aplicativo → Metrô → Aplicativo        53.6 min · R$ 30.52 · 1630 g · expandiu 101 nós
+  Pareto: 95 rotas não dominadas, 4385 rótulos, 1.33 ms
+    ★ A pé → Ônibus → A pé → Metrô → Ônibus → A pé         105.1 min · R$ 8.55 · 535 g  (pontuação 0.346)
+      A pé → Ônibus → BRT → A pé → Metrô → Aplicativo      91.0 min · R$ 20.85 · 745 g  (pontuação 0.403)
+      A pé → Ônibus → BRT → A pé → Metrô → A pé → Ônibus → 114.2 min · R$ 17.15 · 434 g  (pontuação 0.416)
+      Aplicativo → Ônibus → A pé                           78.9 min · R$ 21.61 · 1727 g  (pontuação 0.443)
+      Aplicativo → BRT → A pé → Metrô → Aplicativo         72.9 min · R$ 29.84 · 1319 g  (pontuação 0.454)
+      A pé → Ônibus → BRT → A pé → Metrô → A pé → Biciclet 147.9 min · R$ 17.85 · 314 g  (pontuação 0.495)
+      Aplicativo                                           43.2 min · R$ 41.50 · 3056 g  (pontuação 0.569)
+
+## Horário de pico
+  Dijkstra (tempo)                           Aplicativo                             62.6 min · R$ 51.88 · 3056 g · expandiu 97 nós
+  Dijkstra (custo)                           A pé → Ônibus → A pé → Metrô → Ônibus  189.8 min · R$ 8.55 · 691 g · expandiu 84 nós
+  Dijkstra (co₂)                             A pé → Ônibus → BRT → A pé → Metrô → A 158.5 min · R$ 17.85 · 273 g · expandiu 58 nós
+  A* (h admissível, 30 km/h)                 Aplicativo                             62.6 min · R$ 51.88 · 3056 g · expandiu 68 nós
+  Soma ponderada por aresta (Etapa 2)        Aplicativo → Metrô → Aplicativo        66.1 min · R$ 37.09 · 1630 g · expandiu 101 nós
+  Pareto: 80 rotas não dominadas, 4240 rótulos, 1.00 ms
+    ★ A pé → Ônibus → A pé → Metrô → Ônibus → A pé         120.2 min · R$ 8.55 · 535 g  (pontuação 0.364)
+      A pé → Ônibus → BRT → A pé → Metrô → Aplicativo      100.8 min · R$ 22.85 · 745 g  (pontuação 0.415)
+      Aplicativo → A pé → Metrô → Ônibus → A pé            91.1 min · R$ 25.89 · 1294 g  (pontuação 0.446)
+      Aplicativo → Metrô → Aplicativo                      66.1 min · R$ 37.09 · 1630 g  (pontuação 0.475)
+      A pé → Ônibus → BRT → A pé → Metrô → A pé → Biciclet 153.9 min · R$ 17.85 · 314 g  (pontuação 0.481)
+      Aplicativo → BRT → A pé → Metrô → Aplicativo         84.3 min · R$ 35.16 · 1319 g  (pontuação 0.485)
+      Aplicativo                                           62.6 min · R$ 51.88 · 3056 g  (pontuação 0.645)
+
+  RMR: heurística a 25 km/h admissível? NÃO (3 nós) · v_max = 29.6 km/h
+
+# Escalabilidade (redes sintéticas, média de 20 consultas)
+algoritmo,V,E,tempo_medio_ms,nos_expandidos,operacoes_fila,referencia_(V+E)log2V
+Dijkstra,100,804,0.0039,38.5,93.4,6006
+A*,100,804,0.0035,24.1,60.4,6006
+Dijkstra,500,4010,0.0251,176.8,397.4,40436
+A*,500,4010,0.0193,136.6,316.1,40436
+Dijkstra,1000,8018,0.0610,611.9,1404.5,89871
+A*,1000,8018,0.0559,430.4,1022.0,89871
+Dijkstra,2000,16050,0.0778,734.9,1702.2,197932
+A*,2000,16050,0.0581,377.4,904.5,197932
+Dijkstra,5000,40162,0.3021,2682.3,6114.8,554938
+A*,5000,40162,0.2288,1644.8,3868.1,554938
+Dijkstra,10000,80346,1.0112,4967.1,11299.9,1200492
+A*,10000,80346,0.5549,2103.1,4949.9,1200492
+Dijkstra,20000,160662,2.9708,10736.4,24364.8,2581247
+A*,20000,160662,1.3623,3898.4,9199.2,2581247
+Dijkstra,50000,401712,6.0742,21121.6,47969.8,7051062
+A*,50000,401712,3.1258,8314.4,19428.0,7051062
