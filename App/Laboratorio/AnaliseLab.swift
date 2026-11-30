@@ -59,14 +59,27 @@ struct AnaliseLab {
         let ranking = Escolha.classificar(pareto.rotas, pesos: pesos, metodo: planejador.metodo)
 
         // α de 0 a 1, β:γ mantidos na proporção 3:2 do projeto
+        func recomendada(_ a: Double) -> String {
+            let p = Preferencias(alfa: a, beta: (1 - a) * 0.6, gama: (1 - a) * 0.4)
+            return Escolha.classificar(pareto.rotas, pesos: p, metodo: planejador.metodo).first?.rota.resumo ?? "—"
+        }
         var faixas: [Faixa] = []
         let passo = 0.025
         var a = 0.0
         while a < 1 - 1e-9 {
-            let p = Preferencias(alfa: a, beta: (1 - a) * 0.6, gama: (1 - a) * 0.4)
-            let nome = Escolha.classificar(pareto.rotas, pesos: p, metodo: planejador.metodo).first?.rota.resumo ?? "—"
+            let nome = recomendada(a)
             if let ultima = faixas.last, ultima.rota == nome {
                 faixas[faixas.count - 1] = Faixa(inicio: ultima.inicio, fim: a + passo, rota: nome)
+            } else if let ultima = faixas.last {
+                // antes mostrava o primeiro ponto da grade depois da virada (0,575 → "0,58");
+                // bisseção entre os dois pontos acha a virada de verdade
+                var lo = a - passo, hi = a
+                for _ in 0..<30 {
+                    let m = (lo + hi) / 2
+                    if recomendada(m) == ultima.rota { lo = m } else { hi = m }
+                }
+                faixas[faixas.count - 1] = Faixa(inicio: ultima.inicio, fim: hi, rota: ultima.rota)
+                faixas.append(Faixa(inicio: hi, fim: a + passo, rota: nome))
             } else {
                 faixas.append(Faixa(inicio: a, fim: a + passo, rota: nome))
             }

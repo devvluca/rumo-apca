@@ -86,8 +86,8 @@ struct LaboratorioView: View {
                            cor: .orange)
                 }
                 if let app {
-                    achado(4, "A soma ponderada por aresta penaliza rotas com mais trechos",
-                           "Normalizando cada aresta separadamente (limites 40 min, R$ 45, 3.300 g), o aplicativo acumula \(Formato.numero(a.somaPorAresta.valorOtimizado, casas: 3)) e a rota multimodal, com 4 arestas, acumula mais. Por isso o código da Etapa 2 também escolhe \(app.resumo.lowercased()).",
+                    achado(4, "Os limites por aresta distorcem os pesos",
+                           "A Etapa 2 divide cada aresta por limites de um trecho só (40 min, R$ 45, 3.300 g). Como a soma é linear, é o mesmo que dividir os totais da rota por esses limites, e o tempo da rota multimodal (82 min) passa do dobro de 40: o tempo pesa cerca de 2× mais do que o α indica. O aplicativo fica com \(Formato.numero(a.somaPorAresta.valorOtimizado, casas: 3)), e por isso o código da Etapa 2 também escolhe \(app.resumo.lowercased()).",
                            cor: .orange)
                 }
                 if let melhor = pontuacoes.first, let segunda = pontuacoes.dropFirst().first {
