@@ -5,6 +5,9 @@ Calcula rotas entre a **Igreja da Sé (Olinda)** e a **Igrejinha de Piedade (Jab
 
 Equipe: Nicolas Abreu · João Luiz Cardozo · Miguel Albuquerque · Igor Gabriel · Luca Aguiar
 
+**Versão web (abre em qualquer navegador): https://devvluca.github.io/rumo-apca/**
+A pasta `Web/` tem o mesmo motor traduzido para TypeScript (React + Leaflet), com os dados exportados do RumoCore. Os testes em `Web/src/motor/__tests__` conferem que as rotas, tempos, custos e emissões são idênticos aos do app em Swift.
+
 | Rotas | Itinerário | Laboratório |
 |---|---|---|
 | ![](Capturas/01-rotas.png) | ![](Capturas/02-itinerario.png) | ![](Capturas/03-laboratorio.png) |

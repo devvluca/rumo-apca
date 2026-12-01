@@ -1,0 +1,872 @@
+[
+  {
+    "a25" : [
+      43.179002787737957,
+      2
+    ],
+    "aest" : [
+      43.179002787737957,
+      10
+    ],
+    "caso" : "fora",
+    "d" : "piedade",
+    "dij" : [
+      43.179002787737957,
+      88
+    ],
+    "exib" : [
+      "A pé → Ônibus → A pé → Metrô → Ônibus → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → A pé → Bicicleta → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → A pé → Ônibus → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → Aplicativo",
+      "Aplicativo",
+      "Aplicativo → BRT → A pé → Metrô → Aplicativo",
+      "Aplicativo → Ônibus → A pé"
+    ],
+    "front" : 95,
+    "o" : "se",
+    "rec" : [
+      105.06688063699659,
+      8.5500000000000007,
+      534.589870124556,
+      0.3455556490145763
+    ],
+    "recResumo" : "A pé → Ônibus → A pé → Metrô → Ônibus → A pé",
+    "recTrechos" : [
+      "caminhada||Igreja da Sé|Praça do Carmo|1",
+      "onibus|Rio Doce ⇄ Cais de Santa Rita|Praça do Carmo|Terminal Cais de Santa Rita|5",
+      "caminhada||Terminal Cais de Santa Rita|Estação Recife|1",
+      "metro|Metrô · Linha Sul|Estação Recife|TI Prazeres|10",
+      "transbordo|Alimentadora TI Prazeres ⇄ Piedade|TI Prazeres|TI Prazeres|0",
+      "onibus|Alimentadora TI Prazeres ⇄ Piedade|TI Prazeres|Piedade · Bernardo Vieira de Melo|2",
+      "caminhada||Piedade · Bernardo Vieira de Melo|Igrejinha de Piedade|1"
+    ],
+    "rotulos" : 4385,
+    "soma" : [
+      0.97217593669449198,
+      53.595560498395429
+    ],
+    "tch" : [
+      66.276052759655329,
+      0.11079563676564676
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      62.609554042220033,
+      58
+    ],
+    "aest" : [
+      62.609554042220033,
+      68
+    ],
+    "caso" : "pico",
+    "d" : "piedade",
+    "dij" : [
+      62.609554042220033,
+      97
+    ],
+    "exib" : [
+      "A pé → Ônibus → A pé → Metrô → Ônibus → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → A pé → Bicicleta → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → Aplicativo",
+      "Aplicativo",
+      "Aplicativo → A pé → Metrô → Ônibus → A pé",
+      "Aplicativo → BRT → A pé → Metrô → Aplicativo",
+      "Aplicativo → Metrô → Aplicativo"
+    ],
+    "front" : 80,
+    "o" : "se",
+    "rec" : [
+      120.18065528723619,
+      8.5500000000000007,
+      534.589870124556,
+      0.36352838314003799
+    ],
+    "recResumo" : "A pé → Ônibus → A pé → Metrô → Ônibus → A pé",
+    "recTrechos" : [
+      "caminhada||Igreja da Sé|Praça do Carmo|1",
+      "onibus|Rio Doce ⇄ Cais de Santa Rita|Praça do Carmo|Terminal Cais de Santa Rita|5",
+      "caminhada||Terminal Cais de Santa Rita|Estação Recife|1",
+      "metro|Metrô · Linha Sul|Estação Recife|TI Prazeres|10",
+      "transbordo|Alimentadora TI Prazeres ⇄ Piedade|TI Prazeres|TI Prazeres|0",
+      "onibus|Alimentadora TI Prazeres ⇄ Piedade|TI Prazeres|Piedade · Bernardo Vieira de Melo|2",
+      "caminhada||Piedade · Bernardo Vieira de Melo|Igrejinha de Piedade|1"
+    ],
+    "rotulos" : 4240,
+    "soma" : [
+      1.1726257583966493,
+      66.12887956790135
+    ],
+    "tch" : [
+      96.585290908769352,
+      0.1137089002556088
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      53.973753484672443,
+      14
+    ],
+    "aest" : [
+      53.973753484672443,
+      47
+    ],
+    "caso" : "chuva",
+    "d" : "piedade",
+    "dij" : [
+      53.973753484672443,
+      93
+    ],
+    "exib" : [
+      "A pé → Ônibus → A pé → Metrô → Ônibus → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → A pé → Metrô → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → A pé → Ônibus → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → Aplicativo",
+      "Aplicativo",
+      "Aplicativo → BRT → A pé → Aplicativo → Metrô → Ônibus → A pé",
+      "Aplicativo → Metrô → Aplicativo"
+    ],
+    "front" : 107,
+    "o" : "se",
+    "rec" : [
+      121.87460089363427,
+      8.5500000000000007,
+      534.589870124556,
+      0.31491920464509704
+    ],
+    "recResumo" : "A pé → Ônibus → A pé → Metrô → Ônibus → A pé",
+    "recTrechos" : [
+      "caminhada||Igreja da Sé|Praça do Carmo|1",
+      "onibus|Rio Doce ⇄ Cais de Santa Rita|Praça do Carmo|Terminal Cais de Santa Rita|5",
+      "caminhada||Terminal Cais de Santa Rita|Estação Recife|1",
+      "metro|Metrô · Linha Sul|Estação Recife|TI Prazeres|10",
+      "transbordo|Alimentadora TI Prazeres ⇄ Piedade|TI Prazeres|TI Prazeres|0",
+      "onibus|Alimentadora TI Prazeres ⇄ Piedade|TI Prazeres|Piedade · Bernardo Vieira de Melo|2",
+      "caminhada||Piedade · Bernardo Vieira de Melo|Igrejinha de Piedade|1"
+    ],
+    "rotulos" : 4229,
+    "soma" : [
+      1.0592128746771721,
+      60.558515537009839
+    ],
+    "tch" : [
+      100.11782643827671,
+      0.1048549195928041
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      34.964388837808755,
+      2
+    ],
+    "aest" : [
+      34.964388837808755,
+      12
+    ],
+    "caso" : "fora",
+    "d" : "aeroporto",
+    "dij" : [
+      34.964388837808755,
+      65
+    ],
+    "exib" : [
+      "A pé → Ônibus → A pé → Metrô → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → A pé → Metrô → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → Aplicativo",
+      "Aplicativo",
+      "Aplicativo → BRT → A pé → Metrô → Aplicativo",
+      "Aplicativo → Metrô → A pé",
+      "Aplicativo → Metrô → Aplicativo"
+    ],
+    "front" : 58,
+    "o" : "se",
+    "rec" : [
+      88.373185095166889,
+      8.5500000000000007,
+      408.97355244854987,
+      0.29292587276000137
+    ],
+    "recResumo" : "A pé → Ônibus → A pé → Metrô → A pé",
+    "recTrechos" : [
+      "caminhada||Igreja da Sé|Praça do Carmo|1",
+      "onibus|Rio Doce ⇄ Cais de Santa Rita|Praça do Carmo|Terminal Cais de Santa Rita|5",
+      "caminhada||Terminal Cais de Santa Rita|Estação Recife|1",
+      "metro|Metrô · Linha Sul|Estação Recife|Estação Aeroporto|7",
+      "caminhada||Estação Aeroporto|Aeroporto do Recife|1"
+    ],
+    "rotulos" : 2460,
+    "soma" : [
+      0.8070319713422508,
+      34.964388837808755
+    ],
+    "tch" : [
+      72.162490621285912,
+      0.094392634121976474
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      50.698363814822692,
+      35
+    ],
+    "aest" : [
+      50.698363814822692,
+      48
+    ],
+    "caso" : "pico",
+    "d" : "aeroporto",
+    "dij" : [
+      50.698363814822692,
+      78
+    ],
+    "exib" : [
+      "A pé → Ônibus → A pé → Metrô → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → A pé → Metrô → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → A pé → Metrô → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → Aplicativo",
+      "Aplicativo",
+      "Aplicativo → BRT → A pé → Aplicativo → Metrô → A pé",
+      "Aplicativo → BRT → A pé → Aplicativo → Metrô → Aplicativo"
+    ],
+    "front" : 45,
+    "o" : "se",
+    "rec" : [
+      100.08204712269746,
+      8.5500000000000007,
+      408.97355244854987,
+      0.30209892860304566
+    ],
+    "recResumo" : "A pé → Ônibus → A pé → Metrô → A pé",
+    "recTrechos" : [
+      "caminhada||Igreja da Sé|Praça do Carmo|1",
+      "onibus|Rio Doce ⇄ Cais de Santa Rita|Praça do Carmo|Terminal Cais de Santa Rita|5",
+      "caminhada||Terminal Cais de Santa Rita|Estação Recife|1",
+      "metro|Metrô · Linha Sul|Estação Recife|Estação Aeroporto|7",
+      "caminhada||Estação Aeroporto|Aeroporto do Recife|1"
+    ],
+    "rotulos" : 2327,
+    "soma" : [
+      0.98396575979580581,
+      58.233266993013245
+    ],
+    "tch" : [
+      78.48668274423062,
+      0.092298878395708189
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      43.705486047260948,
+      13
+    ],
+    "aest" : [
+      43.705486047260948,
+      27
+    ],
+    "caso" : "chuva",
+    "d" : "aeroporto",
+    "dij" : [
+      43.705486047260948,
+      73
+    ],
+    "exib" : [
+      "A pé → Ônibus → A pé → Metrô → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → A pé → Metrô → A pé",
+      "A pé → Ônibus → BRT → A pé → Metrô → Aplicativo",
+      "Aplicativo",
+      "Aplicativo → BRT → A pé → Metrô → Aplicativo",
+      "Aplicativo → Metrô → A pé",
+      "Aplicativo → Metrô → Aplicativo"
+    ],
+    "front" : 45,
+    "o" : "se",
+    "rec" : [
+      105.33430765059978,
+      8.5500000000000007,
+      408.97355244854987,
+      0.3816862875558788
+    ],
+    "recResumo" : "A pé → Ônibus → A pé → Metrô → A pé",
+    "recTrechos" : [
+      "caminhada||Igreja da Sé|Praça do Carmo|1",
+      "onibus|Rio Doce ⇄ Cais de Santa Rita|Praça do Carmo|Terminal Cais de Santa Rita|5",
+      "caminhada||Terminal Cais de Santa Rita|Estação Recife|1",
+      "metro|Metrô · Linha Sul|Estação Recife|Estação Aeroporto|7",
+      "caminhada||Estação Aeroporto|Aeroporto do Recife|1"
+    ],
+    "rotulos" : 2219,
+    "soma" : [
+      0.90887158908726151,
+      49.578347415673605
+    ],
+    "tch" : [
+      83.577533195242225,
+      0.13828130639693945
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      30.765251228080842,
+      2
+    ],
+    "aest" : [
+      30.765251228080842,
+      6
+    ],
+    "caso" : "fora",
+    "d" : "marco_zero",
+    "dij" : [
+      30.765251228080842,
+      64
+    ],
+    "exib" : [
+      "A pé → Metrô → A pé",
+      "A pé → Metrô → A pé → Metrô → A pé",
+      "A pé → Ônibus → Metrô → A pé",
+      "A pé → Ônibus → Metrô → Aplicativo",
+      "Aplicativo",
+      "Aplicativo → Metrô → A pé",
+      "Aplicativo → Metrô → Aplicativo"
+    ],
+    "front" : 55,
+    "o" : "piedade",
+    "rec" : [
+      77.870630788599428,
+      4.2999999999999998,
+      183.32400929863906,
+      0.27767280093032898
+    ],
+    "recResumo" : "A pé → Ônibus → Metrô → A pé",
+    "recTrechos" : [
+      "caminhada||Igrejinha de Piedade|Piedade · Bernardo Vieira de Melo|1",
+      "onibus|Alimentadora TI Prazeres ⇄ Piedade|Piedade · Bernardo Vieira de Melo|TI Prazeres|2",
+      "transbordo|Metrô · Linha Sul|TI Prazeres|TI Prazeres|0",
+      "metro|Metrô · Linha Sul|TI Prazeres|Estação Recife|10",
+      "caminhada||Estação Recife|Marco Zero|2"
+    ],
+    "rotulos" : 3572,
+    "soma" : [
+      0.70713357261999898,
+      42.184833999788097
+    ],
+    "tch" : [
+      54.865326261047997,
+      0.086883457598745009
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      44.609614280717217,
+      25
+    ],
+    "aest" : [
+      44.609614280717217,
+      43
+    ],
+    "caso" : "pico",
+    "d" : "marco_zero",
+    "dij" : [
+      44.609614280717217,
+      70
+    ],
+    "exib" : [
+      "A pé → Bicicleta → A pé → Metrô → A pé",
+      "A pé → Metrô → A pé",
+      "A pé → Metrô → A pé → Metrô → A pé",
+      "A pé → Ônibus → Metrô → A pé",
+      "A pé → Ônibus → Metrô → A pé → Aplicativo",
+      "Aplicativo",
+      "Aplicativo → Metrô → Aplicativo"
+    ],
+    "front" : 39,
+    "o" : "piedade",
+    "rec" : [
+      81.275543411308476,
+      4.2999999999999998,
+      183.32400929863906,
+      0.28778548809723525
+    ],
+    "recResumo" : "A pé → Ônibus → Metrô → A pé",
+    "recTrechos" : [
+      "caminhada||Igrejinha de Piedade|Piedade · Bernardo Vieira de Melo|1",
+      "onibus|Alimentadora TI Prazeres ⇄ Piedade|Piedade · Bernardo Vieira de Melo|TI Prazeres|2",
+      "transbordo|Metrô · Linha Sul|TI Prazeres|TI Prazeres|0",
+      "metro|Metrô · Linha Sul|TI Prazeres|Estação Recife|10",
+      "caminhada||Estação Recife|Marco Zero|2"
+    ],
+    "rotulos" : 2796,
+    "soma" : [
+      0.82628139110082321,
+      49.583326144920711
+    ],
+    "tch" : [
+      61.786321734571331,
+      0.09460351275329977
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      38.456564035101053,
+      7
+    ],
+    "aest" : [
+      38.456564035101053,
+      22
+    ],
+    "caso" : "chuva",
+    "d" : "marco_zero",
+    "dij" : [
+      38.456564035101053,
+      66
+    ],
+    "exib" : [
+      "A pé → Metrô → A pé",
+      "A pé → Metrô → A pé → Metrô → A pé",
+      "A pé → Metrô → Aplicativo",
+      "A pé → Ônibus → Metrô → A pé",
+      "A pé → Ônibus → Metrô → A pé → Aplicativo",
+      "Aplicativo",
+      "Aplicativo → Metrô → Aplicativo"
+    ],
+    "front" : 55,
+    "o" : "piedade",
+    "rec" : [
+      90.233083844159282,
+      4.2999999999999998,
+      183.32400929863906,
+      0.2465496392326581
+    ],
+    "recResumo" : "A pé → Ônibus → Metrô → A pé",
+    "recTrechos" : [
+      "caminhada||Igrejinha de Piedade|Piedade · Bernardo Vieira de Melo|1",
+      "onibus|Alimentadora TI Prazeres ⇄ Piedade|Piedade · Bernardo Vieira de Melo|TI Prazeres|2",
+      "transbordo|Metrô · Linha Sul|TI Prazeres|TI Prazeres|0",
+      "metro|Metrô · Linha Sul|TI Prazeres|Estação Recife|10",
+      "caminhada||Estação Recife|Marco Zero|2"
+    ],
+    "rotulos" : 4427,
+    "soma" : [
+      0.75851199029453098,
+      46.295107413750657
+    ],
+    "tch" : [
+      76.592679171880235,
+      0.097475485584550658
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      35.933245062626391,
+      2
+    ],
+    "aest" : [
+      35.933245062626391,
+      10
+    ],
+    "caso" : "fora",
+    "d" : "piedade",
+    "dij" : [
+      35.933245062626391,
+      86
+    ],
+    "exib" : [
+      "A pé → BRT → A pé → Metrô → A pé → Bicicleta → A pé",
+      "A pé → BRT → A pé → Metrô → Ônibus → A pé",
+      "Aplicativo",
+      "Aplicativo → Metrô → A pé",
+      "Aplicativo → Metrô → Aplicativo",
+      "Aplicativo → Metrô → Ônibus → A pé",
+      "Aplicativo → Ônibus → A pé"
+    ],
+    "front" : 49,
+    "o" : "tacaruna",
+    "rec" : [
+      77.692261984217794,
+      8.5500000000000007,
+      318.21146790959972,
+      0.31500541023195028
+    ],
+    "recResumo" : "A pé → BRT → A pé → Metrô → Ônibus → A pé",
+    "recTrechos" : [
+      "caminhada||Shopping Tacaruna|Estação Tacaruna|1",
+      "brt|BRT Norte-Sul|Estação Tacaruna|Terminal Cais de Santa Rita|2",
+      "caminhada||Terminal Cais de Santa Rita|Estação Recife|1",
+      "metro|Metrô · Linha Sul|Estação Recife|TI Prazeres|10",
+      "transbordo|Alimentadora TI Prazeres ⇄ Piedade|TI Prazeres|TI Prazeres|0",
+      "onibus|Alimentadora TI Prazeres ⇄ Piedade|TI Prazeres|Piedade · Bernardo Vieira de Melo|2",
+      "caminhada||Piedade · Bernardo Vieira de Melo|Igrejinha de Piedade|1"
+    ],
+    "rotulos" : 2292,
+    "soma" : [
+      0.79026900233359187,
+      45.919344431711679
+    ],
+    "tch" : [
+      58.599836692971579,
+      0.084910899019813108
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      52.103205340808266,
+      55
+    ],
+    "aest" : [
+      52.103205340808266,
+      59
+    ],
+    "caso" : "pico",
+    "d" : "piedade",
+    "dij" : [
+      52.103205340808266,
+      97
+    ],
+    "exib" : [
+      "A pé → BRT → A pé → Metrô → A pé → Bicicleta → A pé",
+      "A pé → BRT → A pé → Metrô → A pé → Metrô → A pé",
+      "A pé → BRT → A pé → Metrô → A pé → Ônibus → A pé",
+      "A pé → BRT → A pé → Metrô → Aplicativo",
+      "A pé → BRT → A pé → Metrô → Ônibus → A pé",
+      "Aplicativo",
+      "Aplicativo → Metrô → Aplicativo"
+    ],
+    "front" : 38,
+    "o" : "tacaruna",
+    "rec" : [
+      82.746613638854328,
+      8.5500000000000007,
+      318.21146790959972,
+      0.32249183667377956
+    ],
+    "recResumo" : "A pé → BRT → A pé → Metrô → Ônibus → A pé",
+    "recTrechos" : [
+      "caminhada||Shopping Tacaruna|Estação Tacaruna|1",
+      "brt|BRT Norte-Sul|Estação Tacaruna|Terminal Cais de Santa Rita|2",
+      "caminhada||Terminal Cais de Santa Rita|Estação Recife|1",
+      "metro|Metrô · Linha Sul|Estação Recife|TI Prazeres|10",
+      "transbordo|Alimentadora TI Prazeres ⇄ Piedade|TI Prazeres|TI Prazeres|0",
+      "onibus|Alimentadora TI Prazeres ⇄ Piedade|TI Prazeres|Piedade · Bernardo Vieira de Melo|2",
+      "caminhada||Piedade · Bernardo Vieira de Melo|Igrejinha de Piedade|1"
+    ],
+    "rotulos" : 2099,
+    "soma" : [
+      0.93512344199398645,
+      54.99836627120991
+    ],
+    "tch" : [
+      67.20136186086053,
+      0.082054261691176619
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      44.916556328282986,
+      16
+    ],
+    "aest" : [
+      44.916556328282986,
+      45
+    ],
+    "caso" : "chuva",
+    "d" : "piedade",
+    "dij" : [
+      44.916556328282986,
+      92
+    ],
+    "exib" : [
+      "A pé → BRT → A pé → Metrô → A pé",
+      "A pé → BRT → A pé → Metrô → A pé → Metrô → A pé",
+      "A pé → BRT → A pé → Metrô → A pé → Ônibus → A pé",
+      "A pé → BRT → A pé → Metrô → Aplicativo",
+      "A pé → BRT → A pé → Metrô → Ônibus → A pé",
+      "Aplicativo",
+      "Aplicativo → Metrô → Aplicativo"
+    ],
+    "front" : 53,
+    "o" : "tacaruna",
+    "rec" : [
+      88.551391387820644,
+      8.5500000000000007,
+      318.21146790959972,
+      0.28295280167175996
+    ],
+    "recResumo" : "A pé → BRT → A pé → Metrô → Ônibus → A pé",
+    "recTrechos" : [
+      "caminhada||Shopping Tacaruna|Estação Tacaruna|1",
+      "brt|BRT Norte-Sul|Estação Tacaruna|Terminal Cais de Santa Rita|2",
+      "caminhada||Terminal Cais de Santa Rita|Estação Recife|1",
+      "metro|Metrô · Linha Sul|Estação Recife|TI Prazeres|10",
+      "transbordo|Alimentadora TI Prazeres ⇄ Piedade|TI Prazeres|TI Prazeres|0",
+      "onibus|Alimentadora TI Prazeres ⇄ Piedade|TI Prazeres|Piedade · Bernardo Vieira de Melo|2",
+      "caminhada||Piedade · Bernardo Vieira de Melo|Igrejinha de Piedade|1"
+    ],
+    "rotulos" : 2258,
+    "soma" : [
+      0.85331776510788493,
+      50.963245453655148
+    ],
+    "tch" : [
+      64.603650125934195,
+      0.077204340943053992
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      33.433290937091947,
+      2
+    ],
+    "aest" : [
+      33.433290937091947,
+      7
+    ],
+    "caso" : "fora",
+    "d" : "se",
+    "dij" : [
+      33.433290937091947,
+      88
+    ],
+    "exib" : [
+      "A pé → Bicicleta → A pé → Ônibus → BRT → Ônibus → A pé",
+      "A pé → Ônibus → Aplicativo",
+      "A pé → Ônibus → Ônibus → A pé",
+      "Aplicativo",
+      "Aplicativo → A pé → Metrô → A pé → BRT → Aplicativo",
+      "Aplicativo → Metrô → Aplicativo → A pé → BRT → Aplicativo",
+      "Aplicativo → Ônibus → A pé"
+    ],
+    "front" : 74,
+    "o" : "boa_viagem",
+    "rec" : [
+      84.628405162532331,
+      8.5999999999999996,
+      736.46645362344577,
+      0.44832606738241487
+    ],
+    "recResumo" : "A pé → Ônibus → Ônibus → A pé",
+    "recTrechos" : [
+      "caminhada||Praia de Boa Viagem|Boa Viagem · Pracinha|1",
+      "onibus|Cais de Santa Rita ⇄ Piedade (via Boa Viagem)|Boa Viagem · Pracinha|Terminal Cais de Santa Rita|4",
+      "onibus|Rio Doce ⇄ Cais de Santa Rita|Terminal Cais de Santa Rita|Praça do Carmo|5",
+      "caminhada||Praça do Carmo|Igreja da Sé|1"
+    ],
+    "rotulos" : 3590,
+    "soma" : [
+      0.77072199690111431,
+      33.433290937091947
+    ],
+    "tch" : [
+      59.003361527942516,
+      0.13543732065706554
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      48.478271858783323,
+      32
+    ],
+    "aest" : [
+      48.478271858783323,
+      48
+    ],
+    "caso" : "pico",
+    "d" : "se",
+    "dij" : [
+      48.478271858783323,
+      90
+    ],
+    "exib" : [
+      "A pé → Bicicleta → A pé → Metrô → A pé → BRT → Ônibus → A pé",
+      "A pé → Ônibus → A pé → Metrô → A pé → BRT → Ônibus → A pé",
+      "A pé → Ônibus → Aplicativo",
+      "A pé → Ônibus → Ônibus → A pé",
+      "Aplicativo",
+      "Aplicativo → Metrô → A pé → BRT → Ônibus → A pé",
+      "Aplicativo → Metrô → Aplicativo → A pé → BRT → Aplicativo"
+    ],
+    "front" : 67,
+    "o" : "boa_viagem",
+    "rec" : [
+      109.17728694998053,
+      8.5999999999999996,
+      736.46645362344577,
+      0.49825115015898924
+    ],
+    "recResumo" : "A pé → Ônibus → Ônibus → A pé",
+    "recTrechos" : [
+      "caminhada||Praia de Boa Viagem|Boa Viagem · Pracinha|1",
+      "onibus|Cais de Santa Rita ⇄ Piedade (via Boa Viagem)|Boa Viagem · Pracinha|Terminal Cais de Santa Rita|4",
+      "onibus|Rio Doce ⇄ Cais de Santa Rita|Terminal Cais de Santa Rita|Praça do Carmo|5",
+      "caminhada||Praça do Carmo|Igreja da Sé|1"
+    ],
+    "rotulos" : 3322,
+    "soma" : [
+      1.0122009250889232,
+      48.478271858783323
+    ],
+    "tch" : [
+      80.049675960656501,
+      0.16564148992761801
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      41.791613671364935,
+      12
+    ],
+    "aest" : [
+      41.791613671364935,
+      30
+    ],
+    "caso" : "chuva",
+    "d" : "se",
+    "dij" : [
+      41.791613671364935,
+      86
+    ],
+    "exib" : [
+      "A pé → Ônibus → A pé → Aplicativo → Metrô → A pé → BRT → Aplicativo",
+      "A pé → Ônibus → A pé → Metrô → A pé → BRT → Ônibus → A pé",
+      "A pé → Ônibus → Aplicativo",
+      "A pé → Ônibus → Ônibus → A pé",
+      "Aplicativo",
+      "Aplicativo → Metrô → Aplicativo → A pé → BRT → Aplicativo",
+      "Aplicativo → Ônibus → A pé"
+    ],
+    "front" : 68,
+    "o" : "boa_viagem",
+    "rec" : [
+      102.89831648786102,
+      8.5999999999999996,
+      736.46645362344577,
+      0.40782147797350865
+    ],
+    "recResumo" : "A pé → Ônibus → Ônibus → A pé",
+    "recTrechos" : [
+      "caminhada||Praia de Boa Viagem|Boa Viagem · Pracinha|1",
+      "onibus|Cais de Santa Rita ⇄ Piedade (via Boa Viagem)|Boa Viagem · Pracinha|Terminal Cais de Santa Rita|4",
+      "onibus|Rio Doce ⇄ Cais de Santa Rita|Terminal Cais de Santa Rita|Praça do Carmo|5",
+      "caminhada||Praça do Carmo|Igreja da Sé|1"
+    ],
+    "rotulos" : 3881,
+    "soma" : [
+      0.87520103107952663,
+      41.791613671364935
+    ],
+    "tch" : [
+      81.14154203250348,
+      0.13747654986292179
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      43.179002787737957,
+      2
+    ],
+    "aest" : [
+      43.179002787737957,
+      10
+    ],
+    "caso" : "alag",
+    "d" : "piedade",
+    "dij" : [
+      43.179002787737957,
+      88
+    ],
+    "exib" : [
+      "Aplicativo",
+      "Aplicativo → A pé → Metrô → A pé",
+      "Aplicativo → A pé → Ônibus → A pé",
+      "Aplicativo → BRT → A pé → Aplicativo → Metrô → A pé → Ônibus → A pé",
+      "Aplicativo → BRT → Aplicativo → A pé → Metrô → A pé → Metrô → A pé",
+      "Aplicativo → Metrô → Aplicativo",
+      "Aplicativo → Metrô → Ônibus → A pé"
+    ],
+    "front" : 92,
+    "o" : "se",
+    "rec" : [
+      66.276052759655329,
+      22.52,
+      1370.8150369978243,
+      0.39756132322344079
+    ],
+    "recResumo" : "Aplicativo → Metrô → Ônibus → A pé",
+    "recTrechos" : [
+      "aplicativo||Igreja da Sé|Estação Recife|1",
+      "metro|Metrô · Linha Sul|Estação Recife|TI Prazeres|10",
+      "transbordo|Alimentadora TI Prazeres ⇄ Piedade|TI Prazeres|TI Prazeres|0",
+      "onibus|Alimentadora TI Prazeres ⇄ Piedade|TI Prazeres|Piedade · Bernardo Vieira de Melo|2",
+      "caminhada||Piedade · Bernardo Vieira de Melo|Igrejinha de Piedade|1"
+    ],
+    "rotulos" : 3787,
+    "soma" : [
+      0.97217593669449198,
+      53.595560498395429
+    ],
+    "tch" : [
+      66.276052759655329,
+      0.074771729225005495
+    ],
+    "vmax" : 29.62962962962963
+  },
+  {
+    "a25" : [
+      35,
+      2
+    ],
+    "aest" : [
+      35,
+      2
+    ],
+    "caso" : "q2",
+    "d" : "Igrejinha_Piedade",
+    "dij" : [
+      35,
+      4
+    ],
+    "exib" : [
+      "Aplicativo",
+      "Ônibus → Metrô → Metrô → Ônibus"
+    ],
+    "front" : 2,
+    "o" : "Igreja_Se",
+    "rec" : [
+      82,
+      14,
+      525,
+      0.6328125
+    ],
+    "recResumo" : "Ônibus → Metrô → Metrô → Ônibus",
+    "recTrechos" : [
+      "onibus||Igreja da Sé (Olinda)|Terminal Rio Doce|1",
+      "metro||Terminal Rio Doce|Estação Joana Bezerra|1",
+      "metro||Estação Joana Bezerra|Terminal Barro|1",
+      "onibus||Terminal Barro|Igrejinha de Piedade (Jaboatão)|1"
+    ],
+    "rotulos" : 7,
+    "soma" : [
+      0.91143939393939399,
+      35
+    ],
+    "tch" : [
+      35,
+      0.30499999999999999
+    ],
+    "vmax" : 40.418245908653262
+  }
+]
