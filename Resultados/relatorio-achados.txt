@@ -27,7 +27,7 @@
   Dijkstra (co₂)                             A pé → Ônibus → BRT → A pé → Metrô → A 153.9 min · R$ 17.85 · 273 g · expandiu 58 nós
   A* (h admissível, 30 km/h)                 Aplicativo                             43.2 min · R$ 41.50 · 3056 g · expandiu 10 nós
   Soma ponderada por aresta (Etapa 2)        Aplicativo → Metrô → Aplicativo        53.6 min · R$ 30.52 · 1630 g · expandiu 101 nós
-  Pareto: 95 rotas não dominadas, 4385 rótulos, 1.33 ms
+  Pareto: 95 rotas não dominadas, 4385 rótulos, 1.20 ms
     ★ A pé → Ônibus → A pé → Metrô → Ônibus → A pé         105.1 min · R$ 8.55 · 535 g  (pontuação 0.346)
       A pé → Ônibus → BRT → A pé → Metrô → Aplicativo      91.0 min · R$ 20.85 · 745 g  (pontuação 0.403)
       A pé → Ônibus → BRT → A pé → Metrô → A pé → Ônibus → 114.2 min · R$ 17.15 · 434 g  (pontuação 0.416)
@@ -42,7 +42,7 @@
   Dijkstra (co₂)                             A pé → Ônibus → BRT → A pé → Metrô → A 158.5 min · R$ 17.85 · 273 g · expandiu 58 nós
   A* (h admissível, 30 km/h)                 Aplicativo                             62.6 min · R$ 51.88 · 3056 g · expandiu 68 nós
   Soma ponderada por aresta (Etapa 2)        Aplicativo → Metrô → Aplicativo        66.1 min · R$ 37.09 · 1630 g · expandiu 101 nós
-  Pareto: 80 rotas não dominadas, 4240 rótulos, 1.00 ms
+  Pareto: 80 rotas não dominadas, 4240 rótulos, 0.93 ms
     ★ A pé → Ônibus → A pé → Metrô → Ônibus → A pé         120.2 min · R$ 8.55 · 535 g  (pontuação 0.364)
       A pé → Ônibus → BRT → A pé → Metrô → Aplicativo      100.8 min · R$ 22.85 · 745 g  (pontuação 0.415)
       Aplicativo → A pé → Metrô → Ônibus → A pé            91.1 min · R$ 25.89 · 1294 g  (pontuação 0.446)
@@ -52,6 +52,21 @@
       Aplicativo                                           62.6 min · R$ 51.88 · 3056 g  (pontuação 0.645)
 
   RMR: heurística a 25 km/h admissível? NÃO (3 nós) · v_max = 29.6 km/h
+
+# Dijkstra × A* nos cenários intermunicipais (critério tempo, média de 20.000 consultas após aquecimento)
+cenario,condicao,algoritmo,tempo_medio_ms,nos_expandidos,relaxamentos,insercoes_heap,maior_heap,tempo_otimo_min
+C1,fora de pico,Dijkstra,0.0040,88,540,117,35,43.18
+C1,fora de pico,A*,0.0012,10,151,52,43,43.18
+C2,fora de pico,Dijkstra,0.0030,65,402,96,35,34.96
+C2,fora de pico,A*,0.0013,12,152,51,40,34.96
+C3,fora de pico,Dijkstra,0.0028,64,407,85,33,30.77
+C3,fora de pico,A*,0.0008,6,66,38,33,30.77
+C4,fora de pico,Dijkstra,0.0043,86,535,121,35,35.93
+C4,fora de pico,A*,0.0013,10,166,52,43,35.93
+C1,pico,Dijkstra,0.0046,97,574,132,34,62.61
+C1,pico,A*,0.0045,68,480,111,44,62.61
+C1,chuva forte,Dijkstra,0.0044,93,561,126,35,53.97
+C1,chuva forte,A*,0.0032,47,375,87,44,53.97
 
 # Escalabilidade (redes sintéticas, média de 20 consultas)
 algoritmo,V,E,tempo_medio_ms,nos_expandidos,operacoes_fila,referencia_(V+E)log2V

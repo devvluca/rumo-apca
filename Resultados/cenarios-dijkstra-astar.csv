@@ -1,0 +1,13 @@
+cenario,condicao,algoritmo,tempo_medio_ms,nos_expandidos,relaxamentos,insercoes_heap,maior_heap,tempo_otimo_min
+C1,fora de pico,Dijkstra,0.0040,88,540,117,35,43.18
+C1,fora de pico,A*,0.0012,10,151,52,43,43.18
+C2,fora de pico,Dijkstra,0.0030,65,402,96,35,34.96
+C2,fora de pico,A*,0.0013,12,152,51,40,34.96
+C3,fora de pico,Dijkstra,0.0028,64,407,85,33,30.77
+C3,fora de pico,A*,0.0008,6,66,38,33,30.77
+C4,fora de pico,Dijkstra,0.0043,86,535,121,35,35.93
+C4,fora de pico,A*,0.0013,10,166,52,43,35.93
+C1,pico,Dijkstra,0.0046,97,574,132,34,62.61
+C1,pico,A*,0.0045,68,480,111,44,62.61
+C1,chuva forte,Dijkstra,0.0044,93,561,126,35,53.97
+C1,chuva forte,A*,0.0032,47,375,87,44,53.97

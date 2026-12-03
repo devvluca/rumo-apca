@@ -21,7 +21,7 @@ Pela linha de comando:
 
 ```bash
 cd RumoCore && swift test                                  # 16 testes do motor de rotas
-cd RumoCore && swift run -c release rumo-bench ../Resultados   # relatório de achados + CSV de escalabilidade
+cd RumoCore && swift run -c release rumo-bench ../Resultados   # achados, Dijkstra × A* nos cenários e escalabilidade
 ```
 
 ## Estrutura
@@ -42,7 +42,7 @@ App/                           interface SwiftUI (Liquid Glass, MapKit, Swift Ch
   Rotas/                       mapa, painel de rotas, itinerário, prioridade (α, β, γ), condições
   Laboratorio/                 comparação de algoritmos, fronteira de Pareto, sensibilidade, rastreio, escalabilidade
   Projeto/                     sobre o projeto, equipe, limitações
-Resultados/                    relatorio-achados.txt e escalabilidade.csv (para o artigo)
+Resultados/                    relatorio-achados.txt, cenarios-dijkstra-astar.csv e escalabilidade.csv (para o artigo)
 Capturas/                      telas do app
 ```
 
@@ -65,6 +65,8 @@ Reproduzindo o Quadro 2 exatamente como no relatório (`Resultados/relatorio-ach
 5. **Correção adotada no Rumo.** Primeiro a busca de Pareto encontra todas as rotas não dominadas, somando os critérios ao longo da rota inteira. Depois α·tempo + β·custo + γ·CO₂ é aplicado aos totais, cada um dividido pelo maior valor entre as rotas (82 min, R$ 42, 3.200 g). Com os pesos do projeto (0,5/0,3/0,2), a multimodal vence (0,633 contra 0,713). A recomendação só muda para o aplicativo a partir de α ≈ 0,56.
 
 Na rede expandida, fora de pico, a recomendada é: a pé → ônibus até o Cais de Santa Rita → a pé até a Estação Recife → metrô Linha Sul até o TI Prazeres → ônibus integrado → a pé. São 1 h 45, R$ 8,55 e 535 g de CO₂, 83% a menos que o aplicativo. A fronteira tem 95 rotas e é calculada em cerca de 1 ms.
+
+**Dijkstra × A\* nos cenários** (`Resultados/cenarios-dijkstra-astar.csv`, média de 20.000 consultas): fora do pico, o A\* expande de 6 a 12 nós contra 64 a 88 do Dijkstra e é de 2,3 a 3,5 vezes mais rápido, chegando sempre ao mesmo tempo ótimo. No pico a vantagem cai (68 contra 97 nós), porque a heurística continua usando a velocidade do metrô.
 
 **Escalabilidade.** Dijkstra e A\* em redes sintéticas de 100 a 50.000 nós (`Resultados/escalabilidade.csv`): o crescimento acompanha (|V|+|E|)·log|V|, e o A\* expande de 2 a 3 vezes menos nós.
 

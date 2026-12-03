@@ -2,7 +2,8 @@ import Foundation
 import RumoCore
 
 // rumo-bench [pasta-de-saida]
-// Gera o relatório de achados (Quadro 2 e rede RMR) e os CSVs de escalabilidade.
+// Gera o relatório de achados (Quadro 2 e rede RMR), a comparação Dijkstra × A* nos
+// cenários intermunicipais e o CSV de escalabilidade.
 
 let saida = CommandLine.arguments.dropFirst().first(where: { !$0.hasPrefix("--") }).map { URL(fileURLWithPath: $0) }
 var relatorio = ""
@@ -83,6 +84,36 @@ let hR = Busca.analisarHeuristica(g, destino: pi, velocidadeKmh: 25)
 linha()
 linha("  RMR: heurística a 25 km/h admissível? \(hR.admissivel ? "sim" : "NÃO (\(hR.violacoes.count) nós)") · v_max = \(f(g.velocidadeMaximaKmh)) km/h")
 
+// MARK: Dijkstra × A* nos cenários intermunicipais
+linha()
+linha("# Dijkstra × A* nos cenários intermunicipais (critério tempo, média de 20.000 consultas após aquecimento)")
+linha("cenario,condicao,algoritmo,tempo_medio_ms,nos_expandidos,relaxamentos,insercoes_heap,maior_heap,tempo_otimo_min")
+var csvCenarios = "cenario,condicao,algoritmo,tempo_medio_ms,nos_expandidos,relaxamentos,insercoes_heap,maior_heap,tempo_otimo_min\n"
+let paresCenarios = [("C1", "se", "piedade"), ("C2", "se", "aeroporto"), ("C3", "piedade", "marco_zero"), ("C4", "tacaruna", "piedade")]
+let condicoes: [(String, Cenario)] = [("fora de pico", Cenario()), ("pico", Cenario(faixa: .pico)), ("chuva forte", Cenario(chuvaForte: true))]
+let repeticoes = CommandLine.arguments.contains("--rapido") ? 200 : 20_000
+for (nomeCondicao, cenario) in condicoes {
+    let gc = RedeRMR.grafo.aplicando(cenario)
+    let vmax = gc.velocidadeMaximaKmh
+    for (nomePar, o, d) in paresCenarios where nomeCondicao == "fora de pico" || nomePar == "C1" {
+        let (a, b) = (gc.id(o)!, gc.id(d)!)
+        let algoritmos: [(String, () -> ResultadoBusca)] = [
+            ("Dijkstra", { Busca.dijkstra(gc, de: a, para: b, criterio: .tempo) }),
+            ("A*", { Busca.aEstrela(gc, de: a, para: b, velocidadeKmh: vmax) }),
+        ]
+        for (nome, busca) in algoritmos {
+            for _ in 0..<repeticoes { _ = busca() }
+            var total = 0.0
+            var r = busca()
+            for _ in 0..<repeticoes { r = busca(); total += r.metricas.duracaoSegundos }
+            let m = r.metricas
+            let l = "\(nomePar),\(nomeCondicao),\(nome),\(f(total / Double(repeticoes) * 1000, 4)),\(m.nosExpandidos),\(m.relaxamentos),\(m.insercoesFila),\(m.maiorFila),\(f(r.valorOtimizado, 2))"
+            linha(l)
+            csvCenarios += l + "\n"
+        }
+    }
+}
+
 // MARK: Escalabilidade
 linha()
 linha("# Escalabilidade (redes sintéticas, média de 20 consultas)")
@@ -98,5 +129,6 @@ if let pasta = saida {
     try? FileManager.default.createDirectory(at: pasta, withIntermediateDirectories: true)
     try? relatorio.write(to: pasta.appendingPathComponent("relatorio-achados.txt"), atomically: true, encoding: .utf8)
     try? csv.write(to: pasta.appendingPathComponent("escalabilidade.csv"), atomically: true, encoding: .utf8)
+    try? csvCenarios.write(to: pasta.appendingPathComponent("cenarios-dijkstra-astar.csv"), atomically: true, encoding: .utf8)
     print("\nArquivos salvos em \(pasta.path)")
 }
