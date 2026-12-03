@@ -26,19 +26,66 @@ const P = {
   github: 'M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3',
 } as const
 
-export type NomeIcone = keyof typeof P
+const T = { fill: 'none', stroke: 'currentColor', strokeWidth: 2.2, strokeLinecap: 'round', strokeLinejoin: 'round' } as const
+
+/** Ícones desenhados à mão (estilo SF Symbols) para o que o Material não cobre bem. */
+const J = {
+  busca: <g {...T}><circle cx="10.5" cy="10.5" r="6.2" /><path d="M15.2 15.2 20.5 20.5" /></g>,
+  fechar: <g {...T} strokeWidth={2.6}><path d="M6 6l12 12M18 6 6 18" /></g>,
+  check: <g {...T} strokeWidth={2.8}><path d="M4.5 12.5l5 5L19.5 7" /></g>,
+  estrela: <path fill="currentColor" d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" />,
+  pin: <path fill="currentColor" fillRule="evenodd" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 4.4a2.6 2.6 0 1 1 0 5.2 2.6 2.6 0 0 1 0-5.2z" />,
+  predio: <g fill="currentColor"><path d="M12 2.5 21 7v2H3V7z" /><rect x="4.5" y="10.5" width="2.6" height="7" rx=".6" /><rect x="10.7" y="10.5" width="2.6" height="7" rx=".6" /><rect x="16.9" y="10.5" width="2.6" height="7" rx=".6" /><rect x="3" y="19" width="18" height="2.6" rx=".8" /></g>,
+  solNuvem: <g><g {...T} strokeWidth={1.8}><circle cx="9" cy="8.5" r="3.2" /><path d="M9 2.5v1.3M3 8.5h1.3M4.8 4.3l.9.9M13.2 4.3l-.9.9" /></g><path fill="currentColor" d="M9.5 20.5h8.8a3.6 3.6 0 0 0 .5-7.15 5.3 5.3 0 0 0-10.1-.9A4.1 4.1 0 0 0 9.5 20.5z" /></g>,
+  chuva: <g><path fill="currentColor" d="M7.5 15h10a3.8 3.8 0 0 0 .6-7.55A5.7 5.7 0 0 0 7.1 6.6 4.2 4.2 0 0 0 7.5 15z" /><g {...T} strokeWidth={2}><path d="M8 17.5l-1.2 3M12 17.5l-1.2 3M16 17.5l-1.2 3" /></g></g>,
+  relogioAlerta: <g><g {...T} strokeWidth={2}><circle cx="11" cy="12" r="8" /><path d="M11 7.5V12l3 2" /></g><circle cx="19" cy="5.5" r="4.2" fill="currentColor" /><path d="M19 3.3v2.6M19 7.4v.2" stroke="#fff" strokeWidth="1.6" strokeLinecap="round" /></g>,
+  balanca: <g {...T} strokeWidth={1.9}><path d="M12 4v16M7 20h10M5 7h14M12 4.5" /><path d="M5 7l-2.6 6a2.8 2.8 0 0 0 5.2 0zM19 7l-2.6 6a2.8 2.8 0 0 0 5.2 0z" /></g>,
+  ideia: <g {...T} strokeWidth={2}><path d="M9 18h6M10 21h4" /><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z" /></g>,
+  funcao: <text x="12" y="18" textAnchor="middle" fontSize="18" fontStyle="italic" fontFamily="Georgia, serif" fill="currentColor">ƒ</text>,
+  cpu: <g><rect x="6" y="6" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" strokeWidth="2" /><rect x="9.5" y="9.5" width="5" height="5" rx="1" fill="currentColor" /><g {...T} strokeWidth={1.8}><path d="M9 2.5V5M15 2.5V5M9 19v2.5M15 19v2.5M2.5 9H5M2.5 15H5M19 9h2.5M19 15h2.5" /></g></g>,
+  dispersao: <g fill="currentColor"><circle cx="6" cy="16" r="2.2" /><circle cx="10.5" cy="9" r="2.2" /><circle cx="15" cy="13.5" r="2.2" /><circle cx="18.5" cy="6" r="2.2" /><path d="M2.5 21.5h19" stroke="currentColor" strokeWidth="1.6" /></g>,
+  escudo: <g><path d="M12 2.5 4.5 5.5v6c0 4.6 3.2 8.3 7.5 10 4.3-1.7 7.5-5.4 7.5-10v-6z" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" /><path d="M8.6 12.2l2.4 2.4 4.6-4.8" {...T} strokeWidth={2} /></g>,
+  listaNumerada: <g><g {...T} strokeWidth={2}><path d="M10 6h10M10 12h10M10 18h10" /></g><g fill="currentColor" fontSize="6.5" fontWeight="700" fontFamily="-apple-system, sans-serif"><text x="3" y="8.3">1</text><text x="3" y="14.3">2</text><text x="3" y="20.3">3</text></g></g>,
+  graficoSobe: <g {...T} strokeWidth={2.1}><path d="M3 20.5h18M3 3.5v17" /><path d="M6.5 15.5l4-4.5 3 2.5 6-6.5" /><path d="M15.5 7h4v4" /></g>,
+  mapa: <g {...T} strokeWidth={1.9}><path d="M3 6.2 8.7 4l6.6 2.4L21 4.2v13.6L15.3 20l-6.6-2.4L3 19.8z" /><path d="M8.7 4v13.6M15.3 6.4V20" /></g>,
+  grafo: <g><g {...T} strokeWidth={1.8}><path d="M6.5 17.5 12 6.5l5.5 11zM6.5 17.5h11" strokeDasharray="0.5 3" /></g><g fill="currentColor"><circle cx="12" cy="6" r="2.8" /><circle cx="6" cy="18" r="2.8" /><circle cx="18" cy="18" r="2.8" /></g></g>,
+  pessoas: <g fill="currentColor"><circle cx="12" cy="7.5" r="3.2" /><path d="M5.8 19.5c0-3.4 2.8-5.8 6.2-5.8s6.2 2.4 6.2 5.8z" /><circle cx="5" cy="9.5" r="2.3" opacity=".75" /><circle cx="19" cy="9.5" r="2.3" opacity=".75" /><path d="M.8 18.5c0-2.5 1.8-4.2 4.2-4.2 1 0 1.8.3 2.5.7-1.3 1-2.2 2.4-2.5 3.5zM23.2 18.5c0-2.5-1.8-4.2-4.2-4.2-1 0-1.8.3-2.5.7 1.3 1 2.2 2.4 2.5 3.5z" opacity=".75" /></g>,
+  lupaAlerta: <g><g {...T} strokeWidth={2}><circle cx="10.5" cy="10.5" r="6.8" /><path d="M15.6 15.6 21 21" /></g><path d="M10.5 6.8v4.4M10.5 13.8v.1" {...T} strokeWidth={2.2} /></g>,
+  folhaCirculo: <g><circle cx="12" cy="12" r="10" fill="currentColor" /><path fill="#fff" d="M8.2 15.9c-1.4-1.6-1.3-4 .3-5.5 1.8-1.8 7.5-2.1 7.5-2.1s-.3 5.7-2.1 7.5c-1.3 1.3-3.3 1.5-4.8.6.6-1.9 1.8-3.4 3.4-4.4-1.9.9-3.3 2.3-4.3 3.9z" /></g>,
+  recarregar: <g {...T} strokeWidth={2.2}><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3" /><path d="M18.5 3.5v4h-4" /></g>,
+  seta: <g {...T} strokeWidth={2.4}><path d="M9.5 6l6 6-6 6" /></g>,
+  maisMenos: <g {...T} strokeWidth={2}><path d="M7 4v16M3.5 16.5 7 20l3.5-3.5M17 20V4M13.5 7.5 17 4l3.5 3.5" /></g>,
+  ponto: <g><circle cx="12" cy="12" r="8" fill="currentColor" /></g>,
+  caminho: <g><g {...T} strokeWidth={2}><path d="M6 18c4.5 0 3-12 12-12" strokeDasharray="0.5 3.2" /></g><circle cx="6" cy="18" r="2.6" fill="currentColor" /><circle cx="18" cy="6" r="2.6" fill="currentColor" /></g>,
+} as const
+
+export type NomeIcone = keyof typeof P | keyof typeof J
 
 export function Icone({ nome, tamanho = 18, cor = 'currentColor' }: { nome: NomeIcone; tamanho?: number; cor?: string }) {
+  const j = (J as Record<string, JSX.Element>)[nome]
   return (
-    <svg width={tamanho} height={tamanho} viewBox="0 0 24 24" aria-hidden="true" style={{ flexShrink: 0 }}>
-      <path d={P[nome]} fill={cor} />
+    <svg width={tamanho} height={tamanho} viewBox="0 0 24 24" aria-hidden="true" style={{ flexShrink: 0, color: cor }} className="icone">
+      {j ?? <path d={(P as Record<string, string>)[nome]} fill="currentColor" />}
     </svg>
   )
 }
 
-const ICONE_MODAL: Record<Modal, NomeIcone> = {
+const ICONE_MODAL: Record<Modal, keyof typeof P> = {
   caminhada: 'andar', bicicleta: 'bike', onibus: 'onibus', brt: 'onibus',
   metro: 'metro', aplicativo: 'carro', transbordo: 'troca',
 }
 export const IconeModal = ({ modal, tamanho, cor }: { modal: Modal; tamanho?: number; cor?: string }) =>
   <Icone nome={ICONE_MODAL[modal]} tamanho={tamanho} cor={cor} />
+
+/** SVG em texto (para os pinos do Leaflet, que recebem HTML). */
+export function svgIcone(nome: keyof typeof P, tamanho: number, cor = 'currentColor') {
+  return `<svg width="${tamanho}" height="${tamanho}" viewBox="0 0 24 24" aria-hidden="true"><path d="${P[nome]}" fill="${cor}"/></svg>`
+}
+export const NOME_ICONE_MODAL = ICONE_MODAL
+
+/** mappin.circle.fill: círculo vermelho com o alfinete branco. */
+export function svgPinoDestino(tamanho: number) {
+  return `<svg width="${tamanho}" height="${tamanho}" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#eb333d"/><circle cx="17" cy="17" r="16" fill="none" stroke="rgba(0,0,0,.08)"/><circle cx="17" cy="12.5" r="5.2" fill="#fff"/><rect x="15.6" y="16" width="2.8" height="10.5" rx="1.4" fill="#fff"/></svg>`
+}
+export const PinoDestino = ({ tamanho = 18 }: { tamanho?: number }) =>
+  <span style={{ display: 'inline-flex' }} dangerouslySetInnerHTML={{ __html: svgPinoDestino(tamanho) }} />

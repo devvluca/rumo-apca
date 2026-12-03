@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { REDE } from '../motor/dados'
 import { Cenario, ehPico } from '../motor/grafo'
 import { Metodo, PRESETS, PROJETO, Preferencias, RotaAvaliada, classificar, normalizar, paraExibicao, pareto } from '../motor/pareto'
@@ -8,7 +8,16 @@ import { Trecho, modais } from '../motor/rota'
 export function usePlanejador() {
   const [origem, setOrigem] = useState(REDE.id('se')!)
   const [destino, setDestino] = useState(REDE.id('piedade')!)
-  const [pico, setPico] = useState(() => ehPico(new Date()))
+  const [usarHorarioAtual, setUsarHorarioAtual] = useState(true)
+  const [partida, setPartida] = useState(() => new Date())
+  // "agora" anda sozinho: atualiza a cada 30 s para a faixa horária e os horários de chegada
+  const [agora, setAgora] = useState(() => new Date())
+  useEffect(() => {
+    const t = setInterval(() => setAgora(new Date()), 30_000)
+    return () => clearInterval(t)
+  }, [])
+  const horarioEfetivo = usarHorarioAtual ? agora : partida
+  const pico = ehPico(horarioEfetivo)
   const [chuva, setChuva] = useState(false)
   const [segmentos, setSegmentos] = useState<string[]>([])
   const [arestas, setArestas] = useState<number[]>([])
@@ -60,12 +69,16 @@ export function usePlanejador() {
     setSelecionadaId(null)
   }
 
+  const chegada = (minutosDeViagem: number) => new Date(horarioEfetivo.getTime() + minutosDeViagem * 60_000)
+
   return {
     grafo, origem, destino, pico, chuva, segmentos, arestas, pesos, metodo,
+    usarHorarioAtual, setUsarHorarioAtual, partida, setPartida, horarioEfetivo, chegada,
+    alternarSegmento: (seg: string) => setSegmentos(s => (s.includes(seg) ? s.filter(x => x !== seg) : [...s, seg])),
     setOrigem: (v: number) => { setOrigem(v); setSelecionadaId(null) },
     setDestino: (v: number) => { setDestino(v); setSelecionadaId(null) },
     inverter: () => { setOrigem(destino); setDestino(origem); setSelecionadaId(null) },
-    setPico, setChuva, setPesos, setMetodo, setSelecionadaId, interditar,
+    setChuva, setPesos, setMetodo, setSelecionadaId, interditar,
     limparInterdicoes: () => { setSegmentos([]); setArestas([]) },
     pareto: calculo?.pareto ?? null, ms: calculo?.ms ?? 0,
     ranking, exibidas, recomendada, selecionada,

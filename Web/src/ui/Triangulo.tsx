@@ -1,66 +1,88 @@
-import { useRef } from 'react'
+import { useLayoutEffect, useRef, useState } from 'react'
 import { PROJETO, Preferencias, normalizar } from '../motor/pareto'
+import { Icone, NomeIcone } from './Icone'
 
-const W = 300, H = 250
-// vértices: Tempo (topo), Custo (esquerda), CO₂ (direita)
-const lado = Math.min(W, H / 0.866) * 0.8
-const altura = lado * 0.866
-const A = { x: W / 2, y: (H - altura) / 2 + 4 }
-const B = { x: W / 2 - lado / 2, y: A.y + altura }
-const C = { x: W / 2 + lado / 2, y: A.y + altura }
+type P = { x: number; y: number }
+
+/** Vértices: Tempo (topo), Custo (esquerda), CO₂ (direita), como no TrianguloPesos do app. */
+function vertices(w: number, h: number): [P, P, P] {
+  const lado = Math.min(w, h / 0.866) * 0.86
+  const altura = lado * 0.866
+  const topo = { x: w / 2, y: (h - altura) / 2 + 6 }
+  return [topo, { x: w / 2 - lado / 2, y: topo.y + altura }, { x: w / 2 + lado / 2, y: topo.y + altura }]
+}
 
 /** Coordenadas baricêntricas do ponto = pesos (α, β, γ), arredondados a 5%. */
-function baricentrico(px: number, py: number): Preferencias {
-  const det = (B.y - C.y) * (A.x - C.x) + (C.x - B.x) * (A.y - C.y)
-  let l1 = ((B.y - C.y) * (px - C.x) + (C.x - B.x) * (py - C.y)) / det
-  let l2 = ((C.y - A.y) * (px - C.x) + (A.x - C.x) * (py - C.y)) / det
+function baricentrico(p: P, [a, b, c]: [P, P, P]): Preferencias {
+  const det = (b.y - c.y) * (a.x - c.x) + (c.x - b.x) * (a.y - c.y)
+  let l1 = ((b.y - c.y) * (p.x - c.x) + (c.x - b.x) * (p.y - c.y)) / det
+  let l2 = ((c.y - a.y) * (p.x - c.x) + (a.x - c.x) * (p.y - c.y)) / det
   let l3 = 1 - l1 - l2
   l1 = Math.max(0, l1); l2 = Math.max(0, l2); l3 = Math.max(0, l3)
   const s = l1 + l2 + l3
   const r = (x: number) => Math.round((x / s) * 20) / 20
-  const p = { alfa: r(l1), beta: r(l2), gama: r(l3) }
-  return p.alfa + p.beta + p.gama === 0 ? PROJETO : p
+  const pr = { alfa: r(l1), beta: r(l2), gama: r(l3) }
+  return pr.alfa + pr.beta + pr.gama === 0 ? PROJETO : pr
 }
 
 export function Triangulo({ pesos, mudar }: { pesos: Preferencias; mudar: (p: Preferencias) => void }) {
-  const ref = useRef<SVGSVGElement>(null)
+  const ref = useRef<HTMLDivElement>(null)
+  const [w, setW] = useState(320)
+  const h = 250
+  useLayoutEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const ro = new ResizeObserver(([e]) => setW(e.contentRect.width))
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [])
+
+  const v = vertices(w, h)
+  const [A, B, C] = v
   const p = normalizar(pesos)
-  const x = A.x * p.alfa + B.x * p.beta + C.x * p.gama
-  const y = A.y * p.alfa + B.y * p.beta + C.y * p.gama
+  const ponto = { x: A.x * p.alfa + B.x * p.beta + C.x * p.gama, y: A.y * p.alfa + B.y * p.beta + C.y * p.gama }
 
   const mover = (e: React.PointerEvent) => {
-    const svg = ref.current
-    if (!svg) return
-    const r = svg.getBoundingClientRect()
-    mudar(baricentrico(((e.clientX - r.left) / r.width) * W, ((e.clientY - r.top) / r.height) * H))
+    const r = ref.current!.getBoundingClientRect()
+    mudar(baricentrico({ x: e.clientX - r.left, y: e.clientY - r.top }, v))
   }
   const tri = `${A.x},${A.y} ${B.x},${B.y} ${C.x},${C.y}`
-  const meio = (u: { x: number; y: number }, v: { x: number; y: number }) => ({ x: (u.x + v.x) / 2, y: (u.y + v.y) / 2 })
-  const grad = (id: string, de: { x: number; y: number }, ate: { x: number; y: number }, cor: string) => (
+  const meio = (u: P, q: P) => ({ x: (u.x + q.x) / 2, y: (u.y + q.y) / 2 })
+  const grad = (id: string, de: P, ate: P, cor: string) => (
     <linearGradient id={id} gradientUnits="userSpaceOnUse" x1={de.x} y1={de.y} x2={ate.x} y2={ate.y}>
-      <stop offset="0" stopColor={cor} stopOpacity="0.55" /><stop offset="1" stopColor={cor} stopOpacity="0" />
+      <stop offset="0" stopColor={cor} stopOpacity="0.5" /><stop offset="1" stopColor={cor} stopOpacity="0" />
     </linearGradient>
   )
+  const rotulo = (t: string, icone: NomeIcone, cor: string, x: number, y: number) => (
+    <span className="tri-rotulo" style={{ left: x, top: y, color: cor }}><Icone nome={icone} tamanho={13} />{t}</span>
+  )
+  const pct = (x: number) => Math.round(x * 100)
+
   return (
-    <svg ref={ref} viewBox={`0 0 ${W} ${H + 26}`} className="triangulo" role="slider"
-      aria-label={`Pesos: tempo ${Math.round(p.alfa * 100)}%, custo ${Math.round(p.beta * 100)}%, CO₂ ${Math.round(p.gama * 100)}%`}
-      aria-valuenow={Math.round(p.alfa * 100)}
-      onPointerDown={e => { (e.target as Element).setPointerCapture?.(e.pointerId); mover(e) }}
+    <div ref={ref} className="triangulo" role="slider" tabIndex={0}
+      aria-label={`Pesos: tempo ${pct(p.alfa)}%, custo ${pct(p.beta)}%, CO₂ ${pct(p.gama)}%`}
+      aria-valuenow={pct(p.alfa)} aria-valuemin={0} aria-valuemax={100}
+      onPointerDown={e => { e.currentTarget.setPointerCapture(e.pointerId); mover(e) }}
       onPointerMove={e => { if (e.buttons) mover(e) }}>
-      <defs>
-        {grad('gT', A, meio(B, C), '#f08a24')}
-        {grad('gC', B, meio(A, C), '#0a7aff')}
-        {grad('gE', C, meio(A, B), '#28a55f')}
-      </defs>
-      <polygon points={tri} fill="url(#gT)" />
-      <polygon points={tri} fill="url(#gC)" />
-      <polygon points={tri} fill="url(#gE)" />
-      <polygon points={tri} fill="none" stroke="rgba(120,120,128,.45)" strokeWidth="1" />
-      <text x={A.x} y={A.y - 8} textAnchor="middle" className="tri-rotulo" fill="#d4700f">Tempo</text>
-      <text x={B.x} y={B.y + 20} textAnchor="middle" className="tri-rotulo" fill="#0a63d1">Custo</text>
-      <text x={C.x} y={C.y + 20} textAnchor="middle" className="tri-rotulo" fill="#1f8a4c">CO₂</text>
-      <circle cx={x} cy={y} r="14" fill="#fff" style={{ filter: 'drop-shadow(0 3px 6px rgba(0,0,0,.25))' }} />
-      <circle cx={x} cy={y} r="8" fill="#0b8f6a" />
-    </svg>
+      <svg width={w} height={h} aria-hidden="true">
+        <defs>
+          {grad('gT', A, meio(B, C), 'var(--laranja)')}
+          {grad('gC', B, meio(A, C), 'var(--azul)')}
+          {grad('gE', C, meio(A, B), 'var(--verde)')}
+          <filter id="sombraPonto" x="-50%" y="-50%" width="200%" height="200%">
+            <feDropShadow dx="0" dy="3" stdDeviation="3" floodOpacity="0.25" />
+          </filter>
+        </defs>
+        <polygon points={tri} fill="url(#gT)" />
+        <polygon points={tri} fill="url(#gC)" />
+        <polygon points={tri} fill="url(#gE)" />
+        <polygon points={tri} fill="none" stroke="var(--rotulo-3)" strokeWidth="1" />
+        <circle cx={ponto.x} cy={ponto.y} r="15" fill="#fff" filter="url(#sombraPonto)" />
+        <circle cx={ponto.x} cy={ponto.y} r="8" fill="var(--acento)" />
+      </svg>
+      {rotulo('Tempo', 'relogio', 'var(--laranja)', A.x, A.y - 18)}
+      {rotulo('Custo', 'cartao', 'var(--azul)', B.x + 6, B.y + 20)}
+      {rotulo('CO₂', 'folha', 'var(--verde)', C.x - 6, C.y + 20)}
+    </div>
   )
 }
