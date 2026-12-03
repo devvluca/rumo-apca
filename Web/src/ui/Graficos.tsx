@@ -21,7 +21,8 @@ function marcas(max: number, n = 5) {
   const p = 10 ** Math.floor(Math.log10(bruto))
   const passo = [1, 2, 2.5, 5, 10].map(m => m * p).find(s => s >= bruto) ?? bruto
   const out: number[] = []
-  for (let v = 0; v <= max + 1e-9; v += passo) out.push(+v.toFixed(10))
+  // a última marca cobre o máximo, para nenhuma barra passar do topo do gráfico
+  for (let v = 0; ; v += passo) { out.push(+v.toFixed(10)); if (v >= max - 1e-9) break }
   return out
 }
 const fmt = (v: number) => (Math.abs(v) >= 1000 ? numero(v, 0) : Number.isInteger(v) ? String(v) : numero(v, v < 1 ? 2 : 1))

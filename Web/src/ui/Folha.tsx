@@ -50,7 +50,12 @@ export function Folha({ titulo, aberta, fechar, children, botao = 'ok', alturas 
         style={arrasto > 0 ? { transform: `translateY(${arrasto}px)` } : undefined}
         onClick={e => e.stopPropagation()}>
         <div className="folha-pega"
-          onPointerDown={e => { inicio.current = e.clientY; (e.currentTarget as Element).setPointerCapture(e.pointerId) }}
+          onPointerDown={e => {
+            // clique nos botões (✓ / ✕) não começa arrasto: a captura do ponteiro engoliria o clique
+            if ((e.target as Element).closest('button')) return
+            inicio.current = e.clientY
+            e.currentTarget.setPointerCapture(e.pointerId)
+          }}
           onPointerMove={e => { if (inicio.current !== null) setArrasto(e.clientY - inicio.current) }}
           onPointerUp={soltar} onPointerCancel={soltar}>
           <div className="folha-alca" />
